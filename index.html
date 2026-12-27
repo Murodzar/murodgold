@@ -23,7 +23,7 @@
   "name":"Murad Jewellery",
   "description":"G'allaorol tilla dokon va zargar ustasi. Tilla uzuk, oltin sirg'a, kumush buyumlar buyurtma asosida yasash, ta'mirlash, lazer yozish. 15+ yillik tajriba. Jizzax, Samarqand, Toshkent va butun O'zbekiston bo'ylab yetkazib berish.",
   "url":"https://murodgold.com/",
-  "telephone":["+998974812010","+998956279999"],
+  "telephone":["+998956279999"],
   "address":{"@type":"PostalAddress","addressLocality":"G'allaorol","addressRegion":"Jizzax viloyati","addressCountry":"UZ"},
   "areaServed":["Jizzax","Samarqand","Toshkent","O'zbekiston"],
   "openingHours":"Mo-Su 10:00-19:00",
@@ -382,7 +382,7 @@ footer{background:var(--ink);color:rgba(255,255,255,.5);padding:48px 0 28px;}
 <div class="float-wrap">
   <div class="float-lbl" data-i18n="float-lbl">Bog'laning</div>
   <a class="float-btn fb-tg" href="https://t.me/zaruzb" target="_blank" rel="noopener" title="Telegram">✈️</a>
-  <a class="float-btn fb-call" href="tel:+998974812010" title="Qo'ng'iroq">📞</a>
+  <a class="float-btn fb-call" href="tel:+998956279999" title="Qo'ng'iroq">📞</a>
 </div>
 
 <!-- ===================== KATALOG ===================== -->
@@ -476,7 +476,7 @@ footer{background:var(--ink);color:rgba(255,255,255,.5);padding:48px 0 28px;}
         <p data-i18n="svc-cta-p">Narx va muddatni bilib olish uchun hoziroq murojaat qiling</p>
         <div class="svc-cta-btns">
           <a href="https://t.me/zaruzb" target="_blank" rel="noopener" class="btn-dark" style="text-decoration:none;" data-i18n="btn-tg">✈️ Telegram</a>
-          <a href="tel:+998974812010" class="btn-ghost" style="text-decoration:none;" data-i18n="btn-call">📞 Qo'ng'iroq</a>
+          <a href="tel:+998956279999" class="btn-ghost" style="text-decoration:none;" data-i18n="btn-call">📞 Qo'ng'iroq</a>
         </div>
       </div>
     </div>
@@ -613,7 +613,6 @@ footer{background:var(--ink);color:rgba(255,255,255,.5);padding:48px 0 28px;}
       <div class="crd-grid">
         <div class="crd reveal">
           <span class="lbl" data-i18n="phone-lbl">📞 Telefon</span>
-          <a href="tel:+998974812010"><span class="ic">📞</span>+998 97 481-20-10 — Jahongir</a>
           <a href="tel:+998956279999"><span class="ic">📞</span>+998 95 627-99-99 — Murod</a>
         </div>
         <div class="crd reveal rd1">
@@ -634,12 +633,21 @@ footer{background:var(--ink);color:rgba(255,255,255,.5);padding:48px 0 28px;}
         <p data-i18n="cta-p">Muddatni va narxni bilib olish uchun hozir bog'laning — javob berishdan xursandmiz.</p>
         <div class="cc-btns">
           <a href="https://t.me/zaruzb" target="_blank" rel="noopener" class="cc-btn cc-tg" data-i18n="cta-tg">✈️ Telegram orqali yozing</a>
-          <a href="tel:+998974812010" class="cc-btn cc-call" data-i18n="cta-call">📞 Qo'ng'iroq qiling</a>
+          <a href="tel:+998956279999" class="cc-btn cc-call" data-i18n="cta-call">📞 Qo'ng'iroq qiling</a>
         </div>
       </div>
     </div>
   </div>
 </section>
+
+<!-- MAHSULOT DETAIL VIEW -->
+<div class="view" id="v-mahsulot">
+  <div class="wrap">
+    <div id="m-wrap" class="mahsulot-wrap">
+      <div class="skeleton" style="grid-column:1/-1;">Yuklanmoqda...</div>
+    </div>
+  </div>
+</div>
 
 <!-- ===================== FOOTER ===================== -->
 <footer>
@@ -661,7 +669,6 @@ footer{background:var(--ink);color:rgba(255,255,255,.5);padding:48px 0 28px;}
       </div>
       <div class="footer-col">
         <h5 data-i18n="footer-contact">Bog'laning</h5>
-        <a href="tel:+998974812010">📞 +998 97 481-20-10</a>
         <a href="tel:+998956279999">📞 +998 95 627-99-99</a>
         <a href="https://t.me/zaruzb" target="_blank" rel="noopener">✈️ @zaruzb</a>
         <a href="https://instagram.com/murodgold.uz" target="_blank" rel="noopener">📸 @murodgold.uz</a>
@@ -679,23 +686,13 @@ footer{background:var(--ink);color:rgba(255,255,255,.5);padding:48px 0 28px;}
   </div>
 </footer>
 
-<!-- MAHSULOT DETAIL VIEW -->
-<div class="view" id="v-mahsulot">
-  <div class="wrap">
-    <div id="m-wrap" class="mahsulot-wrap">
-      <div class="skeleton" style="grid-column:1/-1;">Yuklanmoqda...</div>
-    </div>
-  </div>
-</div>
-
 <!-- ORDER MODAL -->
 <div class="overlay" id="ordModal">
   <div class="modal">
     <h3 data-i18n="ord-h3">Buyurtma berish</h3>
     <p id="ordItem">Qiziqyapsizmi? Murojaat qiling:</p>
     <a href="https://t.me/zaruzb" target="_blank" rel="noopener" data-i18n="ord-tg">✈️ Telegram orqali yozing</a>
-    <a href="tel:+998974812010" data-i18n="ord-call1">📞 +998 97 481-20-10</a>
-    <a class="alt" href="tel:+998956279999" data-i18n="ord-call2">📞 +998 95 627-99-99</a>
+    <a href="tel:+998956279999" data-i18n="ord-call1">📞 +998 95 627-99-99</a>
     <button class="x" onclick="closeOrd()" data-i18n="ord-close">Yopish</button>
   </div>
 </div>
@@ -779,7 +776,7 @@ const TRANS={
     'fsvc1':'💎 Buyum yasash','fsvc2':"🔨 Ta'mirlash",'fsvc3':'🔤 Lazer yozish','fsvc4':'♻️ Qayta ishlash','fsvc5':"📐 O'lcham o'zgartirish",'fsvc6':'🏪 Tayyor buyumlar','fsvc7':'💍 Mussanit · Natural olmos',
     'float-lbl':"Bog'laning",
     'ord-h3':'Buyurtma berish','ord-tg':'✈️ Telegram orqali yozing',
-    'ord-call1':'📞 +998 97 481-20-10','ord-call2':'📞 +998 95 627-99-99','ord-close':'Yopish',
+    'ord-call1':'📞 +998 95 627-99-99','ord-close':'Yopish',
     'filter-all':'Hammasi','search-ph':'Qidirish…',
     'loading':"Yuklanmoqda…",'empty':"Bu turdagi buyum hozircha yo'q.",'no-items':"Hozircha buyumlar yo'q.",
     'searching':"Qidirilmoqda…",'notfound':"Bu kod bo'yicha buyurtma topilmadi.<br>Kodni tekshiring yoki biz bilan bog'laning.",
@@ -836,7 +833,7 @@ const TRANS={
     'fsvc1':'💎 Изготовление','fsvc2':'🔨 Ремонт','fsvc3':'🔤 Гравировка','fsvc4':'♻️ Переплавка','fsvc5':'📐 Изменение размера','fsvc6':'🏪 Готовые украшения','fsvc7':'💍 Муассанит · Бриллиант',
     'float-lbl':'Связаться',
     'ord-h3':'Сделать заказ','ord-tg':'✈️ Написать в Telegram',
-    'ord-call1':'📞 +998 97 481-20-10','ord-call2':'📞 +998 95 627-99-99','ord-close':'Закрыть',
+    'ord-call1':'📞 +998 95 627-99-99','ord-close':'Закрыть',
     'filter-all':'Все','search-ph':'Поиск…',
     'loading':'Загрузка…','empty':'Изделий этого типа пока нет.','no-items':'Изделий пока нет.',
     'searching':'Поиск…','notfound':'Заказ с этим кодом не найден.<br>Проверьте код или свяжитесь с нами.',
@@ -1016,12 +1013,16 @@ async function lookup(){
   if(!code){area.innerHTML='';return;}
   area.innerHTML='<div class="skeleton">'+t['searching']+'</div>';
   try{
-    let {data}=await sb.from('orders').select('*').eq('code',code).limit(1);
-    let o=data&&data[0];
-    if(!o){
-      const r=await sb.from('orders').select('*').order('created_at',{ascending:false}).limit(500);
-      o=(r.data||[]).find(x=>(x.code||x.id||'').slice(-5).toUpperCase()===code);
-    }
+    // Bazadagi lookup_order faqat shu kodning holatini beradi: telefon, narx va boshqa buyurtmalar chiqmaydi
+    let o=null;
+    const rpc=await sb.rpc('lookup_order',{p_code:code});
+    if(!rpc.error)o=(rpc.data&&rpc.data[0])||null;
+    else if(rpc.error.code==='PGRST202'){
+      // Funksiya bazaga qo'yilguncha: faqat shu kod va faqat ekranda ko'rinadigan ustunlar
+      const r=await sb.from('orders').select('id,code,client,status,metal_type,metal_gram,due_date,created_at,description,images').ilike('code','%'+code).limit(1);
+      if(r.error)throw r.error;
+      if(code.length>=5)o=r.data[0]||null;
+    }else throw rpc.error;
     if(!o){area.innerHTML='<div class="notfound">'+t['notfound']+'</div>';return;}
     const si=Math.max(0,ORDER_STEPS.indexOf(o.status));
     const pct=(si/(ORDER_STEPS.length-1))*100;
