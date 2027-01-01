@@ -281,7 +281,7 @@ footer{background:var(--ink);color:rgba(255,255,255,.5);padding:48px 0 28px;}
 .modal a.alt:hover{background:var(--surface2);border-color:var(--gold-soft);}
 .modal .x{background:none;border:none;color:var(--muted);font-size:13px;margin-top:8px;cursor:pointer;}
 .lb{position:fixed;inset:0;background:rgba(20,19,16,.95);z-index:70;display:none;align-items:center;justify-content:center;flex-direction:column;padding:20px;}
-.lb.on{display:flex;}
+.lb.on{display:flex;touch-action:pan-y pinch-zoom;}
 .lb img{max-width:100%;max-height:80vh;object-fit:contain;border-radius:4px;}
 .lbx{position:absolute;z-index:1;top:14px;right:14px;width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;background:rgba(20,19,16,.78);border:1.5px solid rgba(255,255,255,.7);font-size:26px;line-height:1;cursor:pointer;}
 .lbn{position:absolute;top:50%;transform:translateY(-50%);z-index:1;color:#fff;background:rgba(20,19,16,.78);border:1.5px solid rgba(255,255,255,.7);box-shadow:0 2px 10px rgba(0,0,0,.35);width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:24px;line-height:1;cursor:pointer;transition:background .2s;}
@@ -1171,6 +1171,21 @@ function updateLbCounter(){
   if(c)c.textContent=lbImgs.length>1?(lbI+1)+' / '+lbImgs.length:'';
 }
 document.getElementById('lb').addEventListener('click',e=>{if(e.target.id==='lb')lbClose();});
+/* Barmoq bilan surish: chapga = keyingi, o'ngga = oldingi. Ikki barmoqli kattalashtirishga xalaqit bermaydi */
+(function(){
+  const lb=document.getElementById('lb');let x0=null,y0=0;
+  const zoomed=()=>window.visualViewport&&window.visualViewport.scale>1.05;
+  lb.addEventListener('touchstart',e=>{
+    if(e.touches.length!==1||zoomed()){x0=null;return;}
+    x0=e.touches[0].clientX;y0=e.touches[0].clientY;
+  },{passive:true});
+  lb.addEventListener('touchcancel',()=>{x0=null;},{passive:true});
+  lb.addEventListener('touchend',e=>{
+    if(x0===null||e.touches.length)return;
+    const dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;x0=null;
+    if(lbImgs.length>1&&Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.5)lbNav(dx<0?1:-1);
+  },{passive:true});
+})();
 
 /* ===== KEYBOARD ===== */
 document.addEventListener('keydown',e=>{
